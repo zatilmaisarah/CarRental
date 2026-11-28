@@ -1,0 +1,33 @@
+// Online Java Compiler (Editor)
+// Write and run Java online using this editor.
+import java.util.Scanner;
+ public class Main {
+    public static void main(String[] args) {
+        Scanner input = new Scanner (System.in);
+        int customers = 0;
+        String answer = "YES";
+
+        while (!answer.equalsIgnoreCase("NO")) {
+            System.out.print("Beginning odometer: ");
+            int begin = input.nextInt();
+
+            System.out.print(" Ending odometer: ");
+            int end = input.nextInt();
+
+           System.out.print(" Enter number of days: ");
+            int days = input.nextInt();
+
+            int miles = end - begin;
+            double charge = days * 15 + miles * 0.12;
+
+            System.out.println( "Miles driven " + miles);
+            System.out.println( "Total charge: RM" + charge);
+
+            customers++;
+
+            System.out.print(" Another customers? (YES/NO): ");
+            answer = input.next();
+        }
+        System.out.println( " Customers served: " + customers);
+    }
+}
